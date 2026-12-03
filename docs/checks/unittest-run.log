@@ -1,0 +1,20 @@
+﻿python : test_baseline_passes (test_bank.BankValidatorTest.test_baseline_passes) ... ok
+At line:1 char:343
++ ... + $LASTEXITCODE; python -m unittest discover -s tests -v 2>&1 | Out-F ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_baseline_p..._passes) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_broken_json_goes_red (test_bank.BankValidatorTest.test_broken_json_goes_red) ... ok
+test_csv_cell_mismatch_goes_red (test_bank.BankValidatorTest.test_csv_cell_mismatch_goes_red) ... ok
+test_empty_explanation_goes_red (test_bank.BankValidatorTest.test_empty_explanation_goes_red) ... ok
+test_generator_reproduces_artifacts (test_bank.BankValidatorTest.test_generator_reproduces_artifacts) ... ok
+test_missing_question_goes_red (test_bank.BankValidatorTest.test_missing_question_goes_red) ... ok
+test_short_dialogue_goes_red (test_bank.BankValidatorTest.test_short_dialogue_goes_red) ... ok
+test_type_count_change_goes_red (test_bank.BankValidatorTest.test_type_count_change_goes_red) ... ok
+test_uncovered_knowledge_point_goes_red (test_bank.BankValidatorTest.test_uncovered_knowledge_point_goes_red) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.315s
+
+OK

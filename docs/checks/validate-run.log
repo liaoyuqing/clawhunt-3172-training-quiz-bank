@@ -1,0 +1,59 @@
+题库自检 · 招商顾问练习题（problem 3172）
+仓库根：repo
+
+[1] JSON 可解析性
+  [PASS] json.loads 解析 — 标准库 json 解析成功，文件 39268 字节
+  [PASS] questions 为数组 — 类型 list
+
+[2] 题数与题型分布
+  [PASS] 题目总数 — 实测 30 / 期望 30
+  [PASS] 题型 单选 — 实测 8 / 期望 8
+  [PASS] 题型 多选 — 实测 6 / 期望 6
+  [PASS] 题型 判断 — 实测 4 / 期望 4
+  [PASS] 题型 情景 — 实测 12 / 期望 12
+  [PASS] 无越界题型 — 越界题型 无
+
+[3] 每题 8 字段齐全且非空
+  [PASS] 字段非空 — 缺失 0 处
+  [PASS] question_id 唯一 — 重复 无
+  [PASS] 答案字母落在选项内 — 越界 无
+  [PASS] 多选题答案不少于 2 项 — 异常 无
+  [PASS] 单选/判断/情景为单答案 — 异常 无
+
+[4] 情景题题数与对话轮次
+  [PASS] 情景题数 — 实测 12 / 期望 12
+  [PASS] 每道情景题 3–5 轮且轮次连续 — 异常 无；实测 SCN-01=5、SCN-02=5、SCN-03=5、SCN-04=5、SCN-05=5、SCN-06=5、SCN-07=5、SCN-08=5、SCN-09=5、SCN-10=5、SCN-11=5、SCN-12=5
+
+[5] 异议处理情景题覆盖 4 类异议
+  [PASS] 异议处理情景题数量 — 实测 8 / 期望 >= 6（SCN-01、SCN-02、SCN-03、SCN-04、SCN-05、SCN-06、SCN-07、SCN-08）
+  [PASS] 异议类型 嫌价格高 — 覆盖题号 SCN-01、SCN-02
+  [PASS] 异议类型 通勤不便 — 覆盖题号 SCN-03、SCN-04
+  [PASS] 异议类型 合同期限太长 — 覆盖题号 SCN-05、SCN-06
+  [PASS] 异议类型 想先短租 — 覆盖题号 SCN-07、SCN-08
+
+[6] 知识点覆盖（无漏覆盖）
+  [PASS] 知识点编码在字典内闭合 — 未登记编码 无
+  [PASS] 每个知识点至少 1 题 — 漏覆盖 无；实测 lead-grading(5 题)、official-site-sla(3 题)、first-visit(4 题)、objection-price(2 题)、objection-commute(2 题)、objection-term(2 题)、objection-shortterm(2 题)、quote-approval(3 题)、room-hold(3 题)、assistant-boundary(4 题)
+  [PASS] 覆盖表存在 — docs\knowledge-coverage.md
+  [PASS] 覆盖表列出全部知识点 — 缺 无
+  [PASS] 覆盖表列出全部题号 — 缺 无
+
+[7] CSV 与 JSON 逐题一一对应
+  [PASS] CSV 非空 — 31 行
+  [PASS] 表头为 8 字段 — question_id、type、stem、options、answer、explanation、knowledge_point、difficulty
+  [PASS] 数据行数等于题数 — CSV 30 行 / JSON 30 题
+  [PASS] question_id 集合一致 — CSV 独有 无；JSON 独有 无
+  [PASS] question_id 顺序一致 — 双方顺序一致
+  [PASS] 同名字段逐题逐字一致 — 不一致 0 处
+
+[8] CSV 引号转义
+  [PASS] 解析后重写与原文逐字节相同 — 读写往返一致
+  [PASS] 存在需要转义的字段 — 含逗号/引号/换行的字段 36 个
+  [PASS] 这类字段均已加引号 — 加引号单元 36 个 / 需转义 36 个
+
+[9] 虚构数据与卫生
+  [PASS] 邮箱域名仅 example.com — 其他域名 无
+  [PASS] 题库无禁词 — 命中 无
+  [PASS] 题库无待办标记 — 命中 0 处
+
+RESULT: PASS（0 项不达标）
